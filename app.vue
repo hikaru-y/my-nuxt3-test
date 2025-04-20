@@ -1,7 +1,5 @@
 <template>
-  <NuxtLayout>
-    <v-app>
-      <NuxtPage />
-    </v-app>
-  </NuxtLayout>
+  <div>
+    <h1>Welcome to the homepage</h1>
+  </div>
 </template>
