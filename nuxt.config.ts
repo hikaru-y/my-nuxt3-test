@@ -23,4 +23,12 @@ export default defineNuxtConfig({
       },
     },
   },
+  eslint: {
+    config: {
+      stylistic: {
+        quotes: 'single',
+        semi: true,
+      },
+    },
+  },
 });
