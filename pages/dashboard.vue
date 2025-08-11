@@ -1,0 +1,12 @@
+<script setup lang="ts">
+definePageMeta({
+  middleware: 'auth',
+});
+</script>
+
+<template>
+  <div>
+    <h1>Welcome to your dashboard</h1>
+    <NuxtLink to="/about">Go to Settings</NuxtLink>
+  </div>
+</template>
